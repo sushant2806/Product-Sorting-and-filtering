@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Online Store</h1>
+
+    <div class="Controls">
+
+        <input type="text" id="searchInput" placeholder="Search products..." />
+        
+        <select name="catagory_filter" id="">
+            <option value="all">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Books">Books</option>
+            <option value="Shoes">Shoes</option>
+        </select>
+
+        <select name="sort_option" id="">
+            <option value="">Sort By</option>
+            <option value="price-asc">Price Low → High</option>
+            <option value="price-desc">Price High → Low</option>
+            <option value="name-asc">Name A → Z</option>
+            <option value="name-desc">Name Z → A</option>
+            <option value="rating-asc">Rating Low → High</option>
+            <option value="rating-desc">Rating High → Low</option>
+        </select>
+        
+    </div>
+    <div id="productcontainer">
+        <div class="product-card" data-category="Books">
+        <h3>JavaScript Guide</h3>
+        <p class="price">₹699</p>
+        <p class="rating">⭐ 4.8</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Running Shoes</h3>
+        <p class="price">₹1999</p>
+        <p class="rating">⭐ 4.5</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>WiFi Router</h3>
+        <p class="price">₹1899</p>
+        <p class="rating">⭐ 4.4</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Denim Jacket</h3>
+        <p class="price">₹1499</p>
+        <p class="rating">⭐ 4.3</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>Fiction Novel</h3>
+        <p class="price">₹399</p>
+        <p class="rating">⭐ 4.2</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>Wireless Mouse</h3>
+        <p class="price">₹499</p>
+        <p class="rating">⭐ 4.5</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Boots</h3>
+        <p class="price">₹2499</p>
+        <p class="rating">⭐ 4.6</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Men T-Shirt</h3>
+        <p class="price">₹499</p>
+        <p class="rating">⭐ 4.1</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>Portable Speaker</h3>
+        <p class="price">₹999</p>
+        <p class="rating">⭐ 4.2</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>Python Basics</h3>
+        <p class="price">₹599</p>
+        <p class="rating">⭐ 4.6</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Hoodie</h3>
+        <p class="price">₹1199</p>
+        <p class="rating">⭐ 4.5</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Sneakers</h3>
+        <p class="price">₹1799</p>
+        <p class="rating">⭐ 4.3</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>Smart Watch</h3>
+        <p class="price">₹2999</p>
+        <p class="rating">⭐ 4.6</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>Science Book</h3>
+        <p class="price">₹499</p>
+        <p class="rating">⭐ 4.4</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Blue Jeans</h3>
+        <p class="price">₹1299</p>
+        <p class="rating">⭐ 4.4</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Formal Shoes</h3>
+        <p class="price">₹2299</p>
+        <p class="rating">⭐ 4.4</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>Gaming Keyboard</h3>
+        <p class="price">₹1299</p>
+        <p class="rating">⭐ 4.3</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>History Book</h3>
+        <p class="price">₹450</p>
+        <p class="rating">⭐ 4.1</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Blazer</h3>
+        <p class="price">₹2499</p>
+        <p class="rating">⭐ 4.6</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Sandals</h3>
+        <p class="price">₹799</p>
+        <p class="rating">⭐ 4.1</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>HD Webcam</h3>
+        <p class="price">₹1099</p>
+        <p class="rating">⭐ 4.3</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>Mathematics Book</h3>
+        <p class="price">₹550</p>
+        <p class="rating">⭐ 4.5</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Sweater</h3>
+        <p class="price">₹1099</p>
+        <p class="rating">⭐ 4.4</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Heels</h3>
+        <p class="price">₹1599</p>
+        <p class="rating">⭐ 4.2</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>Power Bank</h3>
+        <p class="price">₹799</p>
+        <p class="rating">⭐ 4.1</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>Biography Book</h3>
+        <p class="price">₹520</p>
+        <p class="rating">⭐ 4.3</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Formal Shirt</h3>
+        <p class="price">₹999</p>
+        <p class="rating">⭐ 4.3</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Loafers</h3>
+        <p class="price">₹1899</p>
+        <p class="rating">⭐ 4.3</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>LED Monitor</h3>
+        <p class="price">₹7999</p>
+        <p class="rating">⭐ 4.7</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>Self Help Book</h3>
+        <p class="price">₹350</p>
+        <p class="rating">⭐ 4.0</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Skirt</h3>
+        <p class="price">₹799</p>
+        <p class="rating">⭐ 4.1</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Slippers</h3>
+        <p class="price">₹399</p>
+        <p class="rating">⭐ 4.0</p>
+        </div>
+
+        <div class="product-card" data-category="Books">
+        <h3>Design Book</h3>
+        <p class="price">₹600</p>
+        <p class="rating">⭐ 4.4</p>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+        <h3>Bluetooth Headphones</h3>
+        <p class="price">₹1499</p>
+        <p class="rating">⭐ 4.4</p>
+        </div>
+
+        <div class="product-card" data-category="Shoes">
+        <h3>Sports Shoes</h3>
+        <p class="price">₹2099</p>
+        <p class="rating">⭐ 4.5</p>
+        </div>
+
+        <div class="product-card" data-category="Clothing">
+        <h3>Women Kurti</h3>
+        <p class="price">₹899</p>
+        <p class="rating">⭐ 4.2</p>
+        </div>
+
+   
+    </div>
+    
+
+    <script src="script.js" ></script>
+</body>
+</html>
